@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Docker Tray
+Comment=Docker container management in system tray
+Exec=/home/mehdi/test/docker-tray/docker_tray.py
+Icon=docker
+Terminal=false
+Type=Application
+Categories=Development;System;
+StartupNotify=false
+X-KDE-autostart-after=panel
